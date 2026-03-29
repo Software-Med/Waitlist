@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "Work Sans", serif;
+    /* border: 1px solid black; */
+    box-sizing: border-box;
+    color: #1330BE;
+}
+a{
+    margin: 0;
+    padding: 0;
+    border: 1px solid;
+}
+body{
+    background: #FFF7D6;
+    font-size: 1.6rem;
+}
+.main{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 100%;
+    max-width: 54rem;
+    padding: 1rem;
+    text-align: center;
+}
+svg{
+    margin-bottom: 1.8rem;
+}
+.main-div{
+    margin-top: 1.2rem;
+}
+.join{
+    font-family: "Caveat", serif;
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.7rem;
+}
+.hero{
+    font-size: 3.2rem;
+    font-weight: 600;
+    line-height: 3.7rem;
+}
+.title{
+    font-size: 1.3rem;
+    font-weight: 400;
+    line-height: 1.6rem;
+    max-width: 51rem;
+}
+
+.mail{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 5rem;
+    /* border: 1px solid; */
+    /* position: relative; */
+}
+.mail::after{
+    content: url('./Vector\ 157.svg');
+    position: relative;
+    top: -5.5rem;
+
+}
+.email {
+    width: 30rem;
+    height: 3rem;
+    padding: .8rem 1rem;
+    border-radius: 30px;
+    border: 1px solid;
+    opacity: 0px;
+}
+.email::placeholder{
+    color: #1330BE;
+    
+}
+.submit{
+    border: 1px solid;
+    width: 15rem;
+    height: 3rem;
+    padding: .8rem .4rem;
+    border-radius: 30px;
+    opacity: 0px;
+    cursor: pointer;
+    background-color: #1330BE;
+    color: #fff;
+    font-size: 1rem;
+}
+button::after{
+    content: url('./Vector.svg');
+    margin-left: 5px;
+}
+
+
+@media (max-width: 520px) {
+  :root {
+    font-size: 14px;
+  }
+  .title, .join {
+    font-size: 1rem;
+  }
+    .hero{
+        font-size: 2.2rem;
+        line-height: 2.5rem;
+    }
+    .mail{
+      margin-left: 1rem;
+    }
+    .mail::after{
+        content: '';
+    }
+    .email {
+      width: 10rem;
+      height: 2.5rem;
+      padding: .5rem;
+      font-size: .8rem;
+    }
+    .submit {
+      width: 8rem;
+      font-size: .8rem;
+      padding: .5rem .2rem;
+      height: 2.5rem;
+    }
+}
